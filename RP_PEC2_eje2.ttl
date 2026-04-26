@@ -1,0 +1,1249 @@
+@prefix : <http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/> .
+
+<http://www.semanticweb.org/vboxuser/ontologies/2026/3/RP_PEC2_eje2> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://www.w3.org/2000/01/rdf-schema#sameAs
+rdfs:sameAs rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/affectsDevice
+:affectsDevice rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf :directProperties ;
+               owl:inverseOf :isAffectedByIncident ;
+               rdfs:domain :Incident ;
+               rdfs:range :Device ;
+               rdfs:comment "Relates the incident with the device." ;
+               rdfs:label "affectsDevice" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/affectsDeviceType
+:affectsDeviceType rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf :directProperties ;
+                   rdfs:domain :Risk ;
+                   rdfs:range :DeviceType ;
+                   rdfs:comment "Relates the risk with the device type." ;
+                   rdfs:label "affectsDeviceType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/causedByIncident
+:causedByIncident rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf :directProperties ;
+                  owl:inverseOf :causesAction ;
+                  rdf:type owl:FunctionalProperty ;
+                  rdfs:domain :Action ;
+                  rdfs:range :Incident ;
+                  rdfs:comment "Relates the action with the incident." ;
+                  rdfs:label "causedByIncident" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/causesAction
+:causesAction rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf :inverted ;
+              rdfs:comment "Inverse of causedByIncident. Relates the incident with the action." ;
+              rdfs:label "causesAction" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/directProperties
+:directProperties rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  rdfs:comment "Properties defined by the data source." ;
+                  rdfs:label "directProperties" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasActionType
+:hasActionType rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf :directProperties ;
+               rdf:type owl:FunctionalProperty ;
+               rdfs:domain :Action ;
+               rdfs:range :ActionType ;
+               rdfs:comment "Determines the type of action." ;
+               rdfs:label "hasActionType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasDeviceType
+:hasDeviceType rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf :directProperties ;
+               rdf:type owl:FunctionalProperty ;
+               rdfs:domain :Device ;
+               rdfs:range :DeviceType ;
+               rdfs:comment "Relates the device with the device type." ;
+               rdfs:label "hasDeviceType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasIncidentType
+:hasIncidentType rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf :directProperties ;
+                 rdf:type owl:FunctionalProperty ;
+                 rdfs:domain :Incident ;
+                 rdfs:range :IncidentType ;
+                 rdfs:comment "Determines the type of incident." ;
+                 rdfs:label "hasIncidentType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasRisk
+:hasRisk rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf :directProperties ;
+         rdf:type owl:FunctionalProperty ;
+         rdfs:domain :Incident ;
+         rdfs:range :Risk ;
+         rdfs:comment "Relates the incident with the risk." ;
+         rdfs:label "hasRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasRiskType
+:hasRiskType rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf :directProperties ;
+             rdf:type owl:FunctionalProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range :RiskType ;
+             rdfs:comment "Determines the type of risk." ;
+             rdfs:label "hasRiskType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/inverted
+:inverted rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          rdfs:comment "Properties that inverse some of the direct properties." ;
+          rdfs:label "InvertedPropeties" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/isAffectedByIncident
+:isAffectedByIncident rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf :inverted ;
+                      rdfs:comment "Inverse of affectsDevice. Relates the device with the incident." ;
+                      rdfs:label "isAffectedByIncident" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/isIn
+:isIn rdf:type owl:ObjectProperty ;
+      rdfs:subPropertyOf :directProperties ;
+      rdfs:domain :Manufacturer ;
+      rdfs:range :Country ;
+      rdfs:comment "Country where the manufacturer is in." ;
+      rdfs:label "isIn" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/isManufacturedBy
+:isManufacturedBy rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf :directProperties ;
+                  owl:inverseOf :manufacturer ;
+                  rdf:type owl:FunctionalProperty ;
+                  rdfs:domain :Device ;
+                  rdfs:range :Manufacturer ;
+                  rdfs:comment "Relates the device with the manufacturer." ;
+                  rdfs:label "isManufacturedBy" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/manufacturer
+:manufacturer rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf :inverted ;
+              rdfs:comment "Inverse of isManufacturedBy. Relates the manufacturer with the device." ;
+              rdfs:label "manufacturer" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/reportedIn
+:reportedIn rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf :directProperties ;
+            rdf:type owl:FunctionalProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range :Country ;
+            rdfs:comment "Countre where the incident was reported." ;
+            rdfs:label "reportedIn" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/reportingEntity
+:reportingEntity rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf :directProperties ;
+                 rdfs:domain :Incident ;
+                 rdfs:range :Manufacturer ;
+                 rdfs:comment "Entity that reported the incident." ;
+                 rdfs:label "reportingEntity" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Action
+:Action rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf owl:topDataProperty ;
+        rdfs:domain :Action .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Device
+:Device rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Incident
+:Incident rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Manufacturer
+:Manufacturer rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Risk
+:Risk rdf:type owl:DatatypeProperty ;
+      rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/action_date
+:action_date rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Action ;
+             rdf:type owl:FunctionalProperty ;
+             rdfs:domain :Action ;
+             rdfs:range xsd:dateTime ;
+             rdfs:comment "Date the action was initiated" ;
+             rdfs:label "action_date" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/authorization_number
+:authorization_number rdf:type owl:DatatypeProperty ;
+                      rdfs:subPropertyOf :Manufacturer ;
+                      rdfs:domain :Manufacturer ;
+                      rdfs:range xsd:string ;
+                      rdfs:comment "Authorization ID" ;
+                      rdfs:label "authorization_number" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/closure_date
+:closure_date rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf :Action ;
+              rdf:type owl:FunctionalProperty ;
+              rdfs:domain :Action ;
+              rdfs:range xsd:dateTime ;
+              rdfs:comment "Date the action ended" ;
+              rdfs:label "closure_date" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/competent_authority
+:competent_authority rdf:type owl:DatatypeProperty ;
+                     rdfs:subPropertyOf :Manufacturer ;
+                     rdfs:domain :Manufacturer ;
+                     rdfs:range xsd:string ;
+                     rdfs:comment "Regulatory Authority" ;
+                     rdfs:label "competent_authority" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/contact_email
+:contact_email rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf :Manufacturer ;
+               rdfs:domain :Manufacturer ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Contact Email" ;
+               rdfs:label "contact_email" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/corrective_action_taken
+:corrective_action_taken rdf:type owl:DatatypeProperty ;
+                         rdfs:subPropertyOf :Incident ;
+                         rdfs:domain :Incident ;
+                         rdfs:range xsd:boolean ;
+                         rdfs:comment "Corrective action taken?" ;
+                         rdfs:label "corrective_action_taken" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/countries_affected
+:countries_affected rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf :Action ;
+                    rdf:type owl:FunctionalProperty ;
+                    rdfs:domain :Action ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Countries affected by the action" ;
+                    rdfs:label "countries_affected" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/description
+:description rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdf:type owl:FunctionalProperty ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Description" ;
+             rdfs:label "description" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/detection_date
+:detection_date rdf:type owl:DatatypeProperty ;
+                rdfs:subPropertyOf :Incident ;
+                rdfs:domain :Incident ;
+                rdfs:range xsd:dateTime ;
+                rdfs:comment "Date the incident was detected" ;
+                rdfs:label "detection_date" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/device_name
+:device_name rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Device ;
+             rdfs:domain :Device ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Device name" ;
+             rdfs:label "device_name" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/devices_affected
+:devices_affected rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf :Action ;
+                  rdfs:domain :Action ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "Number of affected devices" ;
+                  rdfs:label "devices_affected" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/eudamed_fsca_ref
+:eudamed_fsca_ref rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf :Action ;
+                  rdfs:domain :Action ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "Action Reference" ;
+                  rdfs:label "eudamed_fsca_ref" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/eudamed_incident_ref
+:eudamed_incident_ref rdf:type owl:DatatypeProperty ;
+                      rdfs:subPropertyOf :Incident ;
+                      rdfs:domain :Incident ;
+                      rdfs:range xsd:string ;
+                      rdfs:comment "Incident reference." ;
+                      rdfs:label "eudamed_incident_ref" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/eudamed_srn
+:eudamed_srn rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Manufacturer ;
+             rdfs:domain :Manufacturer ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Unique Registration Number" ;
+             rdfs:label "eudamed_srn" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/event_date
+:event_date rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf :Incident ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:dateTime ;
+            rdfs:comment "Date the incident occurred" ;
+            rdfs:label "event_date" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/fsca_id
+:fsca_id rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf :Action ;
+         rdfs:domain :Action ;
+         rdfs:range xsd:string ;
+         rdfs:comment "Action ID" ;
+         rdfs:label "fsca_id" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/imdrf_code
+:imdrf_code rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf :Risk ;
+            rdfs:domain :Risk ;
+            rdfs:range xsd:string ;
+            rdfs:comment "Code that categorizes adverse events of medical devices" ;
+            rdfs:label "imdrf_code" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/intended_purpose
+:intended_purpose rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf :Device ;
+                  rdfs:domain :Device ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "Intended use of the device" ;
+                  rdfs:label "intended_purpose" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_active
+:is_active rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf :Device ;
+           rdfs:domain :Device ;
+           rdfs:range xsd:boolean ;
+           rdfs:comment "Is it an active device?" ;
+           rdfs:label "is_active" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_implantable
+:is_implantable rdf:type owl:DatatypeProperty ;
+                rdfs:subPropertyOf :Device ;
+                rdfs:domain :Device ;
+                rdfs:range xsd:boolean ;
+                rdfs:comment "Is it implantable?" ;
+                rdfs:label "is_implantable" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_ivd
+:is_ivd rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf :Device ;
+        rdfs:domain :Device ;
+        rdfs:range xsd:boolean ;
+        rdfs:comment "Is it an in vitro device?" ;
+        rdfs:label "is_ivd" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_reusable
+:is_reusable rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Device ;
+             rdfs:domain :Device ;
+             rdfs:range xsd:boolean ;
+             rdfs:comment "Can it be reused?" ;
+             rdfs:label "is_reusable" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/name
+:name rdf:type owl:DatatypeProperty ;
+      rdfs:subPropertyOf :Manufacturer ;
+      rdfs:domain :Manufacturer ;
+      rdfs:range xsd:string ;
+      rdfs:comment "Manufacturer Name" ;
+      rdfs:label "name" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/outcome
+:outcome rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf :Incident ;
+         rdfs:domain :Incident ;
+         rdfs:range xsd:string ;
+         rdfs:comment "Outcome of the incident" ;
+         rdfs:label "outcome" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/patient_age
+:patient_age rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Incident ;
+             rdfs:domain :Incident ;
+             rdfs:range xsd:integer ;
+             rdfs:comment "Age of the patient involved in the incident" ;
+             rdfs:label "patient_age" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/patient_sex
+:patient_sex rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Incident ;
+             rdfs:domain :Incident ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Sex of the patient involved in the incident." ;
+             rdfs:label "patient_sex" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/probability
+:probability rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Risk ;
+             rdfs:domain :Risk ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Probability of the risk occurring" ;
+             rdfs:label "probability" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/regulatory_framework
+:regulatory_framework rdf:type owl:DatatypeProperty ;
+                      rdfs:subPropertyOf :Device ;
+                      rdfs:domain :Device ;
+                      rdfs:range xsd:string ;
+                      rdfs:comment "Regulatory framework for the device" ;
+                      rdfs:label "regulatory_framework" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/report_date
+:report_date rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :Incident ;
+             rdfs:domain :Incident ;
+             rdfs:range xsd:dateTime ;
+             rdfs:comment "Date the incident was reported" ;
+             rdfs:label "report_date" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/risk_category
+:risk_category rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf :Risk ;
+               rdfs:domain :Risk ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Risk category" ;
+               rdfs:label "risk_category" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/risk_class
+:risk_class rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf :Device ;
+            rdfs:domain :Device ;
+            rdfs:range xsd:string ;
+            rdfs:comment "Device risk level" ;
+            rdfs:label "risk_class" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/risk_name
+:risk_name rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf :Risk ;
+           rdfs:domain :Risk ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Risk name" ;
+           rdfs:label "risk_name" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/scope
+:scope rdf:type owl:DatatypeProperty ;
+       rdfs:subPropertyOf :Action ;
+       rdfs:domain :Action ;
+       rdfs:range xsd:string ;
+       rdfs:comment "Affected devices" ;
+       rdfs:label "scope" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/severity
+:severity rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf :Risk ;
+          rdfs:domain :Risk ;
+          rdfs:range xsd:string ;
+          rdfs:comment "Risk severity" ;
+          rdfs:label "severity" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/status
+:status rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf :Action ;
+        rdfs:domain :Action ;
+        rdfs:range xsd:string ;
+        rdfs:comment "Action status" ;
+        rdfs:label "status" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/udi_di
+:udi_di rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf :Device ;
+        rdfs:domain :Device ;
+        rdfs:range xsd:string ;
+        rdfs:comment "Unique device identifier" ;
+        rdfs:label "udi_di" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Action
+:Action rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :causedByIncident ;
+                          owl:someValuesFrom :Incident
+                        ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActionType
+:ActionType rdf:type owl:Class ;
+            owl:equivalentClass [ rdf:type owl:Class ;
+                                  owl:oneOf ( :InSituCorrection
+                                              :Recall
+                                              :SafetyAlert
+                                              :UserNotice
+                                            )
+                                ] ;
+            rdfs:comment "Action Type Enumerated Class" ;
+            rdfs:label "ActionType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :Device ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :hasDeviceType ;
+                                owl:hasValue :ActiveDevice
+                              ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActiveImplant
+:ActiveImplant rdf:type owl:Class ;
+               rdfs:subClassOf :Device ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasDeviceType ;
+                                 owl:hasValue :ActiveImplant
+                               ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Country
+:Country rdf:type owl:Class ;
+         rdfs:comment "Country with reports or manufacurers." ;
+         rdfs:label "Country" ;
+         rdfs:sameAs "https://dbpedia.org/ontology/Country" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DangerousDevice
+:DangerousDevice rdf:type owl:Class ;
+                 rdfs:subClassOf :Device ;
+                 rdfs:comment "Devices with risks." ;
+                 rdfs:label "DangerousDevice" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Device
+:Device rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :isManufacturedBy ;
+                          owl:someValuesFrom :Manufacturer
+                        ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DeviceType
+:DeviceType rdf:type owl:Class ;
+            owl:equivalentClass [ rdf:type owl:Class ;
+                                  owl:oneOf ( :ActiveDevice
+                                              :ActiveImplant
+                                              :ImplantableActiveDevice
+                                              :ImplantableDevice
+                                              :InVitroDiagnosticDevice
+                                              :SelfTestDevice
+                                              :SingleUseDevice
+                                            )
+                                ] ;
+            rdfs:comment "This class specifies the type of device. Enumerated Class." ;
+            rdfs:label "DeviceType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ImplantableActiveDevice
+:ImplantableActiveDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :Device ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :hasDeviceType ;
+                                           owl:hasValue :ImplantableActiveDevice
+                                         ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ImplantableDevice
+:ImplantableDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :Device ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :hasDeviceType ;
+                                     owl:hasValue :ImplantableDevice
+                                   ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InSituCorrection
+:InSituCorrection rdf:type owl:Class ;
+                  rdfs:subClassOf :Action ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasActionType ;
+                                    owl:hasValue :InSituCorrection
+                                  ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InVitroDiagnosticDevice
+:InVitroDiagnosticDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :Device ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :hasDeviceType ;
+                                           owl:hasValue :InVitroDiagnosticDevice
+                                         ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                            owl:onProperty :affectsDevice ;
+                            owl:someValuesFrom :Device
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :hasRisk ;
+                            owl:someValuesFrom :Risk
+                          ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/IncidentType
+:IncidentType rdf:type owl:Class ;
+              owl:equivalentClass [ rdf:type owl:Class ;
+                                    owl:oneOf ( :NearMissIncident
+                                                :SeriousIncident
+                                              )
+                                  ] ;
+              rdfs:comment "Incident Type Enumerated Class" ;
+              rdfs:label "IncidentType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Manufacturer
+:Manufacturer rdf:type owl:Class ;
+              rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                owl:onProperty :isIn ;
+                                owl:someValuesFrom :Country
+                              ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/NearMissIncident
+:NearMissIncident rdf:type owl:Class ;
+                  rdfs:subClassOf :Incident ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasIncidentType ;
+                                    owl:hasValue :NearMissIncident
+                                  ] ;
+                  owl:disjointWith :SeriousIncident .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ProblematicDevice
+:ProblematicDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :Device ;
+                   rdfs:comment "Devices with incidences." ;
+                   rdfs:label "ProblematicDevice" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ProblematicManufacturer
+:ProblematicManufacturer rdf:type owl:Class ;
+                         rdfs:subClassOf :Manufacturer ;
+                         rdfs:comment "Manufacturer with problematic devices." ;
+                         rdfs:label "ProblematicManufacturer" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :Action ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasActionType ;
+                          owl:hasValue :Recall
+                        ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Risk
+:Risk rdf:type owl:Class ;
+      rdfs:subClassOf [ rdf:type owl:Restriction ;
+                        owl:onProperty :hasRiskType ;
+                        owl:someValuesFrom :RiskType
+                      ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/RiskType
+:RiskType rdf:type owl:Class ;
+          owl:equivalentClass [ rdf:type owl:Class ;
+                                owl:oneOf ( :ContaminationRisk
+                                            :CybersecurityRisk
+                                            :DiagnosisRisk
+                                            :InfectionRisk
+                                            :InjuryRisk
+                                            :InterferenceRisk
+                                            :MalfunctionRisk
+                                            :MaterialRisk
+                                            :RadiationRisk
+                                            :SoftwareRisk
+                                          )
+                              ] ;
+          rdfs:comment "Risk Type Enumerated Class" ;
+          rdfs:label "RiskType" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SafetyAlert
+:SafetyAlert rdf:type owl:Class ;
+             rdfs:subClassOf :Action ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :hasActionType ;
+                               owl:hasValue :SafetyAlert
+                             ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SelfTestDevice
+:SelfTestDevice rdf:type owl:Class ;
+                rdfs:subClassOf :Device ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :hasDeviceType ;
+                                  owl:hasValue :SelfTestDevice
+                                ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :Incident ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasIncidentType ;
+                                   owl:hasValue :SeriousIncident
+                                 ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SingleUseDevice
+:SingleUseDevice rdf:type owl:Class ;
+                 rdfs:subClassOf :Device ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasDeviceType ;
+                                   owl:hasValue :SingleUseDevice
+                                 ] .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/UserNotice
+:UserNotice rdf:type owl:Class ;
+            rdfs:subClassOf :Action ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :hasActionType ;
+                              owl:hasValue :UserNotice
+                            ] .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActiveDevice
+:ActiveDevice rdf:type owl:NamedIndividual ,
+                       :DeviceType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActiveImplant
+:ActiveImplant rdf:type owl:NamedIndividual ,
+                        :DeviceType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ContaminationRisk
+:ContaminationRisk rdf:type owl:NamedIndividual ,
+                            :RiskType ;
+                   rdfs:comment "There is a risk that the devices causes contamination." ;
+                   rdfs:label "ContaminationRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/CybersecurityRisk
+:CybersecurityRisk rdf:type owl:NamedIndividual ,
+                            :RiskType ;
+                   rdfs:comment "There is a risk that the devices causes cybersecurity issues." ;
+                   rdfs:label "CybersecurityRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DEV-001
+:DEV-001 rdf:type owl:NamedIndividual ,
+                  :Device ;
+         :hasDeviceType :ImplantableActiveDevice ;
+         :isManufacturedBy :MAN-001 ;
+         :device_name "HeartMate 3 LVAD" ;
+         :intended_purpose "Ventricular assist device for end-stage heart failure" ;
+         :is_active "true"^^xsd:boolean ;
+         :is_implantable "true"^^xsd:boolean ;
+         :is_ivd "false"^^xsd:boolean ;
+         :is_reusable "false"^^xsd:boolean ;
+         :regulatory_framework "MDR" ;
+         :risk_class "ClassIII" ;
+         :udi_di "(01)00380740009095" ;
+         rdfs:comment "Instance of device." ;
+         rdfs:label "DEV-001" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DiagnosisRisk
+:DiagnosisRisk rdf:type owl:NamedIndividual ,
+                        :RiskType ;
+               rdfs:comment "There is a risk that the devices produces a wrong diagnosis." ;
+               rdfs:label "DiagnosisRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/FSCA-001
+:FSCA-001 rdf:type owl:NamedIndividual ,
+                   :Action ;
+          :causedByIncident :INC-001 ;
+          :hasActionType :SafetyAlert ;
+          :action_date "2024-02-01T00:00:00"^^xsd:dateTime ;
+          :countries_affected "EU-wide" ;
+          :description "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0â€“3.0." ;
+          :devices_affected "850" ;
+          :eudamed_fsca_ref "EU-FSCA-2024-000001" ;
+          :scope "All HeartMate 3 LVAD units implanted since 2020" ;
+          :status "Open" ;
+          rdfs:comment "Instance of action taken." ;
+          rdfs:label "FSCA-001" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Germany
+:Germany rdf:type owl:NamedIndividual ,
+                  :Country ;
+         rdfs:comment "Represents the Germany country." ;
+         rdfs:label "Germany" ;
+         rdfs:sameAs "https://dbpedia.org/page/Germany" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/INC-001
+:INC-001 rdf:type owl:NamedIndividual ,
+                  :Incident ;
+         :affectsDevice :DEV-001 ;
+         :hasIncidentType :SeriousIncident ;
+         :hasRisk :RSK-003 ;
+         :reportedIn :Germany ;
+         :reportingEntity :MAN-001 ;
+         :corrective_action_taken "true"^^xsd:boolean ;
+         :description "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography." ;
+         :detection_date "2024-01-10T00:00:00"^^xsd:dateTime ;
+         :eudamed_incident_ref "EU-INC-2024-000001" ;
+         :event_date "2024-01-08T00:00:00"^^xsd:dateTime ;
+         :outcome "Serious patient injury - embolic stroke" ;
+         :patient_age 58 ;
+         :patient_sex "Male" ;
+         :report_date "2024-01-15T00:00:00"^^xsd:dateTime ;
+         rdfs:comment "Instance of incident." ;
+         rdfs:label "INC-001" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ImplantableActiveDevice
+:ImplantableActiveDevice rdf:type owl:NamedIndividual ,
+                                  :DeviceType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ImplantableDevice
+:ImplantableDevice rdf:type owl:NamedIndividual ,
+                            :DeviceType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InSituCorrection
+:InSituCorrection rdf:type owl:NamedIndividual ,
+                           :ActionType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InVitroDiagnosticDevice
+:InVitroDiagnosticDevice rdf:type owl:NamedIndividual ,
+                                  :DeviceType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InfectionRisk
+:InfectionRisk rdf:type owl:NamedIndividual ,
+                        :RiskType ;
+               rdfs:comment "There is a risk that the devices causes infections." ;
+               rdfs:label "InfectionRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InjuryRisk
+:InjuryRisk rdf:type owl:NamedIndividual ,
+                     :RiskType ;
+            rdfs:comment "There is a risk that the devices causes injuries." ;
+            rdfs:label "InjuryRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InterferenceRisk
+:InterferenceRisk rdf:type owl:NamedIndividual ,
+                           :RiskType ;
+                  rdfs:comment "There is a risk that the devices causes interferences." ;
+                  rdfs:label "InterferenceRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Ireland
+:Ireland rdf:type owl:NamedIndividual ,
+                  :Country ;
+         rdfs:comment "Represents the Ireland country." ;
+         rdfs:label "Ireland" ;
+         rdfs:sameAs "https://dbpedia.org/page/Ireland" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/MAN-001
+:MAN-001 rdf:type owl:NamedIndividual ,
+                  :Manufacturer ;
+         :isIn :Ireland ;
+         :authorization_number "IE/2017/001234" ;
+         :competent_authority "Health Products Regulatory Authority (HPRA)" ;
+         :contact_email "regulatory@medtronic.com" ;
+         :eudamed_srn "SRN-IE-MED-0001" ;
+         :name "Medtronic plc" ;
+         rdfs:comment "Instance of manufacturer." ;
+         rdfs:label "MAN-001" ;
+         rdfs:sameAs "https://dbpedia.org/page/Medtronic" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/MalfunctionRisk
+:MalfunctionRisk rdf:type owl:NamedIndividual ,
+                          :RiskType ;
+                 rdfs:comment "There is a risk that the devices causes malfunctions." ;
+                 rdfs:label "MalfunctionRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/MaterialRisk
+:MaterialRisk rdf:type owl:NamedIndividual ,
+                       :RiskType ;
+              rdfs:comment "There is a risk that the devices has dangerous materials." ;
+              rdfs:label "MaterialRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/NearMissIncident
+:NearMissIncident rdf:type owl:NamedIndividual ,
+                           :IncidentType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/RSK-003
+:RSK-003 rdf:type owl:NamedIndividual ,
+                  :Risk ;
+         :affectsDeviceType :ImplantableActiveDevice ;
+         :hasRiskType :InjuryRisk ;
+         :description "Thrombus formation on device surface causing embolic events" ;
+         :imdrf_code "A0201" ;
+         :probability "Low" ;
+         :risk_category "Patient Harm" ;
+         :risk_name "Thrombosis - device-related" ;
+         :severity "Critical" ;
+         rdfs:comment "Instance of risk." ;
+         rdfs:label "RSK-003" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/RadiationRisk
+:RadiationRisk rdf:type owl:NamedIndividual ,
+                        :RiskType ;
+               rdfs:comment "There is a risk that the devices causes radiantion issues." ;
+               rdfs:label "RadiationRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Recall
+:Recall rdf:type owl:NamedIndividual ,
+                 :ActionType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SafetyAlert
+:SafetyAlert rdf:type owl:NamedIndividual ,
+                      :ActionType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SelfTestDevice
+:SelfTestDevice rdf:type owl:NamedIndividual ,
+                         :DeviceType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SeriousIncident
+:SeriousIncident rdf:type owl:NamedIndividual ,
+                          :IncidentType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SingleUseDevice
+:SingleUseDevice rdf:type owl:NamedIndividual ,
+                          :DeviceType .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SoftwareRisk
+:SoftwareRisk rdf:type owl:NamedIndividual ,
+                       :RiskType ;
+              rdfs:comment "There is a risk that the devices causes software malfunctions." ;
+              rdfs:label "SoftwareRisk" .
+
+
+###  http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/UserNotice
+:UserNotice rdf:type owl:NamedIndividual ,
+                     :ActionType .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+:Action rdfs:comment "Safety corrective actions (FSCA)." ;
+        rdfs:label "Action" .
+
+
+:ActiveDevice rdfs:comment "Active device." ;
+              rdfs:label "ActiveDevice" .
+
+
+:ActiveImplant rdfs:comment "Active and implant device." ;
+               rdfs:label "ActiveImplant" .
+
+
+:Device rdfs:comment "High-risk medical devices and in vitro diagnostic devices." ;
+        rdfs:label "Device" .
+
+
+:ImplantableActiveDevice rdfs:comment "Implantable and active device." ;
+                         rdfs:label "ImplantableActiveDevice" .
+
+
+:ImplantableDevice rdfs:comment "Implantable device." ;
+                   rdfs:label "ImplantableDevice" .
+
+
+:InSituCorrection rdfs:comment "Corrections on the device were realized in situ." ;
+                  rdfs:label "InSituCorrection" .
+
+
+:InVitroDiagnosticDevice rdfs:comment "In Vitro diagnostic device." ;
+                         rdfs:label "InVitroDiagnosticDevice" .
+
+
+:Incident rdfs:comment "Incident that happened to a device." ;
+          rdfs:label "Incident" .
+
+
+:Manufacturer rdfs:comment "Manufacturer of the device." ;
+              rdfs:label "Manufacturer" .
+
+
+:NearMissIncident rdfs:comment "The incident was not serious and it was difficult to spot." ;
+                  rdfs:label "NearMissIncident" .
+
+
+:Recall rdfs:comment "The device was removed." ;
+        rdfs:label "Recall" .
+
+
+:Risk rdfs:comment "Risk of the device." ;
+      rdfs:label "Risk" .
+
+
+:SafetyAlert rdfs:comment "Inform about the potencial risk to the users." ;
+             rdfs:label "SafetyAlert" .
+
+
+:SelfTestDevice rdfs:comment "Self test and in vitro diagnostic device." ;
+                rdfs:label "SelfTestDevice" .
+
+
+:SeriousIncident rdfs:comment "The incident was serious." ;
+                 rdfs:label "SeriousIncident" .
+
+
+:SingleUseDevice rdfs:comment "Single use device." ;
+                 rdfs:label "SingleUseDevice" .
+
+
+:UserNotice rdfs:comment "A communication is send to users advise on necessary actions to protect safety." ;
+            rdfs:label "UserNotice" .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Action
+                :Country
+                :Device
+                :Incident
+                :Manufacturer
+                :Risk
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ActiveDevice
+                :ActiveImplant
+                :ImplantableActiveDevice
+                :ImplantableDevice
+                :InVitroDiagnosticDevice
+                :SelfTestDevice
+                :SingleUseDevice
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :InSituCorrection
+                :Recall
+                :SafetyAlert
+                :UserNotice
+              )
+] .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+<urn:swrl:var#d> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#m> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#i> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#r> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#t> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :DangerousDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :Manufacturer ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#m>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :isManufacturedBy ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#m>
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ProblematicManufacturer ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#m>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Device ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :Incident ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :affectsDevice ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#d>
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ProblematicDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Device ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :Risk ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :affectsDeviceType ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#t>
+                                                                           ] ;
+                                                                 rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#propertyPredicate> :hasDeviceType ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#t>
+                                                                                      ] ;
+                                                                            rdf:rest rdf:nil
+                                                                          ]
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ProblematicDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
