@@ -1,0 +1,2804 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "undefined" ],
+    "baseIris" : [ "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled", "http://www.w3.org/2001/XMLSchema" ],
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/RP_PEC2_eje2"
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "4",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "5",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "19",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "25",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "80",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "98",
+    "type" : "owl:Class"
+  }, {
+    "id" : "45",
+    "type" : "owl:Class"
+  }, {
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "100",
+    "type" : "owl:Class"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "172",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "173",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "180",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "23",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "181",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "148",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "179",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "owl:Class"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "109",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "114",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "43",
+    "type" : "owl:Class"
+  }, {
+    "id" : "33",
+    "type" : "owl:Class"
+  }, {
+    "id" : "161",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "196",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "112",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "133",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "177",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "128",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "143",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "79",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "209",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "3",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:Datatype"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "0",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "4",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "5",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "19",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "undefined" : "SeriousIncident"
+    },
+    "comment" : {
+      "undefined" : "The incident was serious."
+    },
+    "attributes" : [ "external" ],
+    "id" : "47",
+    "superClasses" : [ "30" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "49",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/IncidentType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 2,
+    "label" : {
+      "IRI-based" : "IncidentType",
+      "undefined" : "IncidentType"
+    },
+    "comment" : {
+      "undefined" : "Incident Type Enumerated Class"
+    },
+    "attributes" : [ "external" ],
+    "id" : "25"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/NearMissIncident",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMissIncident",
+      "undefined" : "NearMissIncident"
+    },
+    "comment" : {
+      "undefined" : "The incident was not serious and it was difficult to spot."
+    },
+    "attributes" : [ "external" ],
+    "id" : "26",
+    "superClasses" : [ "30" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/RiskType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskType",
+      "undefined" : "RiskType"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DiagnosisRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices produces a wrong diagnosis."
+      },
+      "labels" : {
+        "IRI-based" : "DiagnosisRisk",
+        "undefined" : "DiagnosisRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/RadiationRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes radiantion issues."
+      },
+      "labels" : {
+        "IRI-based" : "RadiationRisk",
+        "undefined" : "RadiationRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/CybersecurityRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes cybersecurity issues."
+      },
+      "labels" : {
+        "IRI-based" : "CybersecurityRisk",
+        "undefined" : "CybersecurityRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/MalfunctionRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes malfunctions."
+      },
+      "labels" : {
+        "IRI-based" : "MalfunctionRisk",
+        "undefined" : "MalfunctionRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/MaterialRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices has dangerous materials."
+      },
+      "labels" : {
+        "IRI-based" : "MaterialRisk",
+        "undefined" : "MaterialRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ContaminationRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes contamination."
+      },
+      "labels" : {
+        "IRI-based" : "ContaminationRisk",
+        "undefined" : "ContaminationRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SoftwareRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes software malfunctions."
+      },
+      "labels" : {
+        "IRI-based" : "SoftwareRisk",
+        "undefined" : "SoftwareRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InfectionRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes infections."
+      },
+      "labels" : {
+        "IRI-based" : "InfectionRisk",
+        "undefined" : "InfectionRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InterferenceRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes interferences."
+      },
+      "labels" : {
+        "IRI-based" : "InterferenceRisk",
+        "undefined" : "InterferenceRisk"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InjuryRisk",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "There is a risk that the devices causes injuries."
+      },
+      "labels" : {
+        "IRI-based" : "InjuryRisk",
+        "undefined" : "InjuryRisk"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Risk Type Enumerated Class"
+    },
+    "attributes" : [ "external" ],
+    "id" : "58"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ImplantableActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableActiveDevice",
+      "undefined" : "ImplantableActiveDevice"
+    },
+    "comment" : {
+      "undefined" : "Implantable and active device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "41",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/UserNotice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UserNotice",
+      "undefined" : "UserNotice"
+    },
+    "comment" : {
+      "undefined" : "A communication is send to users advise on necessary actions to protect safety."
+    },
+    "attributes" : [ "external" ],
+    "id" : "14",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Action",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Action",
+      "undefined" : "Action"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/FSCA-001",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "Instance of action taken."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-001",
+        "undefined" : "FSCA-001"
+      }
+    } ],
+    "subClasses" : [ "7", "10", "12", "14" ],
+    "comment" : {
+      "undefined" : "Safety corrective actions (FSCA)."
+    },
+    "attributes" : [ "external" ],
+    "id" : "8"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Recall",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall",
+      "undefined" : "Recall"
+    },
+    "comment" : {
+      "undefined" : "The device was removed."
+    },
+    "attributes" : [ "external" ],
+    "id" : "12",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ProblematicManufacturer",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ProblematicManufacturer",
+      "undefined" : "ProblematicManufacturer"
+    },
+    "comment" : {
+      "undefined" : "Manufacturer with problematic devices."
+    },
+    "attributes" : [ "external" ],
+    "id" : "80",
+    "superClasses" : [ "55" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SafetyAlert",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "undefined" : "SafetyAlert"
+    },
+    "comment" : {
+      "undefined" : "Inform about the potencial risk to the users."
+    },
+    "attributes" : [ "external" ],
+    "id" : "7",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Risk",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "undefined" : "Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/RSK-003",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "Instance of risk."
+      },
+      "labels" : {
+        "IRI-based" : "RSK-003",
+        "undefined" : "RSK-003"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Risk of the device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "2"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InSituCorrection",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InSituCorrection",
+      "undefined" : "InSituCorrection"
+    },
+    "comment" : {
+      "undefined" : "Corrections on the device were realized in situ."
+    },
+    "attributes" : [ "external" ],
+    "id" : "10",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DangerousDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DangerousDevice",
+      "undefined" : "DangerousDevice"
+    },
+    "comment" : {
+      "undefined" : "Devices with risks."
+    },
+    "attributes" : [ "external" ],
+    "id" : "98",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SingleUseDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SingleUseDevice",
+      "undefined" : "SingleUseDevice"
+    },
+    "comment" : {
+      "undefined" : "Single use device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "45",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Country",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "annotations" : {
+      "sameAs" : [ {
+        "identifier" : "sameAs",
+        "language" : "undefined",
+        "value" : "https://dbpedia.org/ontology/Country",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Country",
+      "undefined" : "Country"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Ireland",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/page/Ireland",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "undefined" : "Represents the Ireland country."
+      },
+      "labels" : {
+        "IRI-based" : "Ireland",
+        "undefined" : "Ireland"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Germany",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/page/Germany",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "undefined" : "Represents the Germany country."
+      },
+      "labels" : {
+        "IRI-based" : "Germany",
+        "undefined" : "Germany"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Country with reports or manufacurers."
+    },
+    "attributes" : [ "external" ],
+    "id" : "64"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ProblematicDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ProblematicDevice",
+      "undefined" : "ProblematicDevice"
+    },
+    "comment" : {
+      "undefined" : "Devices with incidences."
+    },
+    "attributes" : [ "external" ],
+    "id" : "100",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "undefined" : "ActiveDevice"
+    },
+    "comment" : {
+      "undefined" : "Active device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "36",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "undefined" : "ImplantableDevice"
+    },
+    "comment" : {
+      "undefined" : "Implantable device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "39",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "172",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActiveImplant",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveImplant",
+      "undefined" : "ActiveImplant"
+    },
+    "comment" : {
+      "undefined" : "Active and implant device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "16",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "73",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "104",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Device",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "undefined" : "Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DEV-001",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "Instance of device."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-001",
+        "undefined" : "DEV-001"
+      }
+    } ],
+    "subClasses" : [ "16", "41", "39", "43", "34", "36", "45", "98", "100" ],
+    "comment" : {
+      "undefined" : "High-risk medical devices and in vitro diagnostic devices."
+    },
+    "attributes" : [ "external" ],
+    "id" : "17"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "173",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "180",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "84",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "92",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "23",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "181",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "90",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "148",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "179",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/ActionType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 4,
+    "label" : {
+      "IRI-based" : "ActionType",
+      "undefined" : "ActionType"
+    },
+    "comment" : {
+      "undefined" : "Action Type Enumerated Class"
+    },
+    "attributes" : [ "external" ],
+    "id" : "28"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "undefined" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/MAN-001",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/page/Medtronic",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "undefined" : "Instance of manufacturer."
+      },
+      "labels" : {
+        "IRI-based" : "MAN-001",
+        "undefined" : "MAN-001"
+      }
+    } ],
+    "subClasses" : [ "80" ],
+    "comment" : {
+      "undefined" : "Manufacturer of the device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "55"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "75",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "77",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "109",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "86",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "71",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "114",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "53",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/Incident",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "undefined" : "Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/INC-001",
+      "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+      "comment" : {
+        "undefined" : "Instance of incident."
+      },
+      "labels" : {
+        "IRI-based" : "INC-001",
+        "undefined" : "INC-001"
+      }
+    } ],
+    "subClasses" : [ "47", "26" ],
+    "comment" : {
+      "undefined" : "Incident that happened to a device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "30"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/InVitroDiagnosticDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "undefined" : "InVitroDiagnosticDevice"
+    },
+    "comment" : {
+      "undefined" : "In Vitro diagnostic device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "43",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/DeviceType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 7,
+    "label" : {
+      "IRI-based" : "DeviceType",
+      "undefined" : "DeviceType"
+    },
+    "comment" : {
+      "undefined" : "This class specifies the type of device. Enumerated Class."
+    },
+    "attributes" : [ "external" ],
+    "id" : "33"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "161",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "196",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "62",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "112",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "133",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "177",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "128",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "56",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/SelfTestDevice",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SelfTestDevice",
+      "undefined" : "SelfTestDevice"
+    },
+    "comment" : {
+      "undefined" : "Self test and in vitro diagnostic device."
+    },
+    "attributes" : [ "external" ],
+    "id" : "34",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "82",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "143",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "88",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "79",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "209",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "3",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "66",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  } ],
+  "property" : [ {
+    "id" : "1",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "6",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "9",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "11",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "13",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "15",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "18",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "22",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "24",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "27",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "29",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "32",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "35",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "37",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "38",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "40",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "42",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "44",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "46",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "48",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "50",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "51",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "52",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "54",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "59",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "61",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "65",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "67",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "68",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "69",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "70",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "74",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "76",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "85",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "87",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "91",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "94",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "96",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "99",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "101",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "103",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "105",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "106",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "107",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "108",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "111",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "113",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "115",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "116",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "117",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "118",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "119",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "120",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "121",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "122",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "123",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "124",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "125",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "126",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "127",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "129",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "130",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "131",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "132",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "134",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "135",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "136",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "137",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "138",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "139",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "140",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "141",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "142",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "144",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "145",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "146",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "147",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "149",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "150",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "151",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "152",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "153",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "154",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "155",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "156",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "157",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "158",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "31",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "159",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "160",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "162",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "163",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "164",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "165",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "166",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "167",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "168",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "169",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "170",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "171",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "174",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "176",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "178",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "182",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "183",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "184",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "185",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "186",
+    "type" : "rdf:Property"
+  }, {
+    "id" : "187",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "188",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "189",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "190",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "191",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "192",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "193",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "194",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "195",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "197",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "198",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "199",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "200",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "201",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "202",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "203",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "204",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "205",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "206",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "207",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "208",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "210",
+    "type" : "owl:objectProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/imdrf_code",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "3",
+    "label" : {
+      "IRI-based" : "imdrf_code",
+      "undefined" : "imdrf_code"
+    },
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Code that categorizes adverse events of medical devices"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "1"
+  }, {
+    "range" : "8",
+    "domain" : "7",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "6"
+  }, {
+    "range" : "8",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "9"
+  }, {
+    "range" : "8",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "11"
+  }, {
+    "range" : "8",
+    "domain" : "14",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "13"
+  }, {
+    "range" : "17",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "15"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "topObjectProperty"
+    },
+    "domain" : "19",
+    "subproperty" : [ "20", "21" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "18"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/closure_date",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "closure_date",
+      "undefined" : "closure_date"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Date the action ended"
+    },
+    "attributes" : [ "datatype", "functional", "external" ],
+    "id" : "22"
+  }, {
+    "domain" : "25",
+    "range" : "26",
+    "id" : "24",
+    "label" : {
+      "IRI-based" : "110",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "28",
+    "range" : "14",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "101",
+      "undefined" : "is a"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/causedByIncident",
+    "inverse" : "31",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "causedByIncident",
+      "undefined" : "causedByIncident"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Relates the action with the incident."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "29"
+  }, {
+    "domain" : "33",
+    "range" : "34",
+    "id" : "32",
+    "label" : {
+      "IRI-based" : "102",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "36",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "103",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "16",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "104",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "39",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "105",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "41",
+    "id" : "40",
+    "label" : {
+      "IRI-based" : "106",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "43",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "107",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "45",
+    "id" : "44",
+    "label" : {
+      "IRI-based" : "108",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "25",
+    "range" : "47",
+    "id" : "46",
+    "label" : {
+      "IRI-based" : "109",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "28",
+    "range" : "10",
+    "id" : "48",
+    "label" : {
+      "IRI-based" : "98",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "28",
+    "range" : "12",
+    "id" : "50",
+    "label" : {
+      "IRI-based" : "99",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "28",
+    "range" : "7",
+    "id" : "51",
+    "label" : {
+      "IRI-based" : "100",
+      "undefined" : "is a"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/risk_category",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "53",
+    "label" : {
+      "IRI-based" : "risk_category",
+      "undefined" : "risk_category"
+    },
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Risk category"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "52"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/name",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "name",
+      "undefined" : "name"
+    },
+    "domain" : "55",
+    "comment" : {
+      "undefined" : "Manufacturer Name"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "54"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasIncidentType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "hasIncidentType",
+      "undefined" : "hasIncidentType"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Determines the type of incident."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "57"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/eudamed_fsca_ref",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "60",
+    "label" : {
+      "IRI-based" : "eudamed_fsca_ref",
+      "undefined" : "eudamed_fsca_ref"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Action Reference"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "59"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/regulatory_framework",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "62",
+    "label" : {
+      "IRI-based" : "regulatory_framework",
+      "undefined" : "regulatory_framework"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Regulatory framework for the device"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "61"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/reportedIn",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "reportedIn",
+      "undefined" : "reportedIn"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Countre where the incident was reported."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/fsca_id",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "66",
+    "label" : {
+      "IRI-based" : "fsca_id",
+      "undefined" : "fsca_id"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Action ID"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "65"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/udi_di",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "udi_di",
+      "undefined" : "udi_di"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Unique device identifier"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "67"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topDataProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "0",
+    "label" : {
+      "IRI-based" : "topDataProperty"
+    },
+    "domain" : "19",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "68"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/affectsDeviceType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "affectsDeviceType",
+      "undefined" : "affectsDeviceType"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Relates the risk with the device type."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "69"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/report_date",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "71",
+    "label" : {
+      "IRI-based" : "report_date",
+      "undefined" : "report_date"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Date the incident was reported"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "70"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/device_name",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "73",
+    "label" : {
+      "IRI-based" : "device_name",
+      "undefined" : "device_name"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Device name"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "72"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/scope",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "75",
+    "label" : {
+      "IRI-based" : "scope",
+      "undefined" : "scope"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Affected devices"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "74"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/risk_name",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "77",
+    "label" : {
+      "IRI-based" : "risk_name",
+      "undefined" : "risk_name"
+    },
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Risk name"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "76"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/event_date",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "79",
+    "label" : {
+      "IRI-based" : "event_date",
+      "undefined" : "event_date"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Date the incident occurred"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "78"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_implantable",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "82",
+    "label" : {
+      "IRI-based" : "is_implantable",
+      "undefined" : "is_implantable"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Is it implantable?"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "81"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/countries_affected",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "84",
+    "label" : {
+      "IRI-based" : "countries_affected",
+      "undefined" : "countries_affected"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Countries affected by the action"
+    },
+    "attributes" : [ "datatype", "functional", "external" ],
+    "id" : "83"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/severity",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "86",
+    "label" : {
+      "IRI-based" : "severity",
+      "undefined" : "severity"
+    },
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Risk severity"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "85"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/intended_purpose",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "88",
+    "label" : {
+      "IRI-based" : "intended_purpose",
+      "undefined" : "intended_purpose"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Intended use of the device"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "87"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/contact_email",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "90",
+    "label" : {
+      "IRI-based" : "contact_email",
+      "undefined" : "contact_email"
+    },
+    "domain" : "55",
+    "comment" : {
+      "undefined" : "Contact Email"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "89"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/competent_authority",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "92",
+    "label" : {
+      "IRI-based" : "competent_authority",
+      "undefined" : "competent_authority"
+    },
+    "domain" : "55",
+    "comment" : {
+      "undefined" : "Regulatory Authority"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "91"
+  }, {
+    "range" : "30",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "93"
+  }, {
+    "range" : "17",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "94"
+  }, {
+    "range" : "17",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "95"
+  }, {
+    "range" : "17",
+    "domain" : "45",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "96"
+  }, {
+    "range" : "17",
+    "domain" : "98",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "97"
+  }, {
+    "range" : "17",
+    "domain" : "100",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "99"
+  }, {
+    "range" : "55",
+    "domain" : "80",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "101"
+  }, {
+    "range" : "30",
+    "domain" : "47",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "102"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/eudamed_incident_ref",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "104",
+    "label" : {
+      "IRI-based" : "eudamed_incident_ref",
+      "undefined" : "eudamed_incident_ref"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Incident reference."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "103"
+  }, {
+    "range" : "17",
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "105"
+  }, {
+    "range" : "17",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "106"
+  }, {
+    "range" : "17",
+    "domain" : "43",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "107"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/status",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "109",
+    "label" : {
+      "IRI-based" : "status",
+      "undefined" : "status"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Action status"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "108"
+  }, {
+    "range" : "45",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "110"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/probability",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "112",
+    "label" : {
+      "IRI-based" : "probability",
+      "undefined" : "probability"
+    },
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Probability of the risk occurring"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "111"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/risk_class",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "114",
+    "label" : {
+      "IRI-based" : "risk_class",
+      "undefined" : "risk_class"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Device risk level"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "113"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/manufacturer",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "manufacturer",
+      "undefined" : "manufacturer"
+    },
+    "superproperty" : [ "21" ],
+    "domain" : "19",
+    "comment" : {
+      "undefined" : "Inverse of isManufacturedBy. Relates the manufacturer with the device."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "115"
+  }, {
+    "range" : "34",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "116"
+  }, {
+    "range" : "43",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "117"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasRiskType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "58",
+    "label" : {
+      "IRI-based" : "hasRiskType",
+      "undefined" : "hasRiskType"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Determines the type of risk."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "118"
+  }, {
+    "range" : "45",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "119"
+  }, {
+    "range" : "34",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "120"
+  }, {
+    "range" : "39",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "121"
+  }, {
+    "range" : "41",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "122"
+  }, {
+    "range" : "41",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "123"
+  }, {
+    "range" : "16",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "124"
+  }, {
+    "range" : "43",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "125"
+  }, {
+    "range" : "39",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "126"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/outcome",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "128",
+    "label" : {
+      "IRI-based" : "outcome",
+      "undefined" : "outcome"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Outcome of the incident"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "127"
+  }, {
+    "domain" : "28",
+    "range" : "7",
+    "id" : "129",
+    "label" : {
+      "IRI-based" : "18",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "28",
+    "range" : "12",
+    "id" : "130",
+    "label" : {
+      "IRI-based" : "17",
+      "undefined" : "is a"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasActionType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "hasActionType",
+      "undefined" : "hasActionType"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Determines the type of action."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "131"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_reusable",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "133",
+    "label" : {
+      "IRI-based" : "is_reusable",
+      "undefined" : "is_reusable"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Can it be reused?"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "132"
+  }, {
+    "domain" : "28",
+    "range" : "14",
+    "id" : "134",
+    "label" : {
+      "IRI-based" : "19",
+      "undefined" : "is a"
+    }
+  }, {
+    "range" : "2",
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "135"
+  }, {
+    "range" : "55",
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "136"
+  }, {
+    "domain" : "28",
+    "range" : "10",
+    "id" : "137",
+    "label" : {
+      "IRI-based" : "16",
+      "undefined" : "is a"
+    }
+  }, {
+    "range" : "2",
+    "domain" : "55",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "138"
+  }, {
+    "range" : "30",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "139"
+  }, {
+    "range" : "2",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "140"
+  }, {
+    "range" : "55",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "141"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_active",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "143",
+    "label" : {
+      "IRI-based" : "is_active",
+      "undefined" : "is_active"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Is it an active device?"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "142"
+  }, {
+    "range" : "7",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "144"
+  }, {
+    "range" : "7",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "145"
+  }, {
+    "range" : "14",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "146"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/authorization_number",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "148",
+    "label" : {
+      "IRI-based" : "authorization_number",
+      "undefined" : "authorization_number"
+    },
+    "domain" : "55",
+    "comment" : {
+      "undefined" : "Authorization ID"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "147"
+  }, {
+    "domain" : "33",
+    "range" : "34",
+    "id" : "149",
+    "label" : {
+      "IRI-based" : "47",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "43",
+    "id" : "150",
+    "label" : {
+      "IRI-based" : "46",
+      "undefined" : "is a"
+    }
+  }, {
+    "range" : "12",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "151"
+  }, {
+    "domain" : "33",
+    "range" : "45",
+    "id" : "152",
+    "label" : {
+      "IRI-based" : "48",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "16",
+    "id" : "153",
+    "label" : {
+      "IRI-based" : "43",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "36",
+    "id" : "154",
+    "label" : {
+      "IRI-based" : "42",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "39",
+    "id" : "155",
+    "label" : {
+      "IRI-based" : "45",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "33",
+    "range" : "41",
+    "id" : "156",
+    "label" : {
+      "IRI-based" : "44",
+      "undefined" : "is a"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasDeviceType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "hasDeviceType",
+      "undefined" : "hasDeviceType"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Relates the device with the device type."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "157"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/isManufacturedBy",
+    "inverse" : "115",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "isManufacturedBy",
+      "undefined" : "isManufacturedBy"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Relates the device with the manufacturer."
+    },
+    "attributes" : [ "someValues", "object", "functional", "external" ],
+    "id" : "158"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/causesAction",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "causesAction",
+      "undefined" : "causesAction"
+    },
+    "superproperty" : [ "21" ],
+    "domain" : "19",
+    "comment" : {
+      "undefined" : "Inverse of causedByIncident. Relates the incident with the action."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "31"
+  }, {
+    "range" : "45",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "159"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/patient_sex",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "161",
+    "label" : {
+      "IRI-based" : "patient_sex",
+      "undefined" : "patient_sex"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Sex of the patient involved in the incident."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "160"
+  }, {
+    "range" : "45",
+    "domain" : "43",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "162"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/isManufacturedBy",
+    "inverse" : "115",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "isManufacturedBy",
+      "undefined" : "isManufacturedBy"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Relates the device with the manufacturer."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "163"
+  }, {
+    "range" : "34",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "164"
+  }, {
+    "range" : "43",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "165"
+  }, {
+    "range" : "34",
+    "domain" : "43",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "166"
+  }, {
+    "range" : "45",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "167"
+  }, {
+    "range" : "43",
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "168"
+  }, {
+    "range" : "39",
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "169"
+  }, {
+    "range" : "45",
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "170"
+  }, {
+    "range" : "34",
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "171"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/affectsDevice",
+    "inverse" : "175",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "affectsDevice",
+      "undefined" : "affectsDevice"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Relates the incident with the device."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "174"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/is_ivd",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "177",
+    "label" : {
+      "IRI-based" : "is_ivd",
+      "undefined" : "is_ivd"
+    },
+    "domain" : "17",
+    "comment" : {
+      "undefined" : "Is it an in vitro device?"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "176"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/action_date",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "179",
+    "label" : {
+      "IRI-based" : "action_date",
+      "undefined" : "action_date"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Date the action was initiated"
+    },
+    "attributes" : [ "datatype", "functional", "external" ],
+    "id" : "178"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasRiskType",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "58",
+    "label" : {
+      "IRI-based" : "hasRiskType",
+      "undefined" : "hasRiskType"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "2",
+    "comment" : {
+      "undefined" : "Determines the type of risk."
+    },
+    "attributes" : [ "someValues", "object", "functional", "external" ],
+    "id" : "182"
+  }, {
+    "range" : "47",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "183"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/reportingEntity",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "reportingEntity",
+      "undefined" : "reportingEntity"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Entity that reported the incident."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "184"
+  }, {
+    "domain" : "25",
+    "range" : "47",
+    "id" : "185",
+    "label" : {
+      "IRI-based" : "58",
+      "undefined" : "is a"
+    }
+  }, {
+    "domain" : "25",
+    "range" : "26",
+    "id" : "186",
+    "label" : {
+      "IRI-based" : "57",
+      "undefined" : "is a"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/corrective_action_taken",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "181",
+    "label" : {
+      "IRI-based" : "corrective_action_taken",
+      "undefined" : "corrective_action_taken"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Corrective action taken?"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "187"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/isIn",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "isIn",
+      "undefined" : "isIn"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "55",
+    "comment" : {
+      "undefined" : "Country where the manufacturer is in."
+    },
+    "attributes" : [ "someValues", "object", "external" ],
+    "id" : "188"
+  }, {
+    "range" : "14",
+    "domain" : "7",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "189"
+  }, {
+    "range" : "14",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "190"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasRisk",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "undefined" : "hasRisk"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Relates the incident with the risk."
+    },
+    "attributes" : [ "someValues", "object", "functional", "external" ],
+    "id" : "191"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/affectsDevice",
+    "inverse" : "175",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "affectsDevice",
+      "undefined" : "affectsDevice"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Relates the incident with the device."
+    },
+    "attributes" : [ "someValues", "object", "external" ],
+    "id" : "192"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/devices_affected",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "172",
+    "label" : {
+      "IRI-based" : "devices_affected",
+      "undefined" : "devices_affected"
+    },
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Number of affected devices"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "193"
+  }, {
+    "range" : "17",
+    "domain" : "8",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "194"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/patient_age",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "196",
+    "label" : {
+      "IRI-based" : "patient_age",
+      "undefined" : "patient_age"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Age of the patient involved in the incident"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "195"
+  }, {
+    "range" : "30",
+    "domain" : "8",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "197"
+  }, {
+    "range" : "55",
+    "domain" : "8",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "198"
+  }, {
+    "range" : "2",
+    "domain" : "8",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "199"
+  }, {
+    "range" : "17",
+    "domain" : "64",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "200"
+  }, {
+    "range" : "30",
+    "domain" : "64",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "201"
+  }, {
+    "range" : "55",
+    "domain" : "64",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "202"
+  }, {
+    "range" : "2",
+    "domain" : "64",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "203"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/causedByIncident",
+    "inverse" : "31",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "causedByIncident",
+      "undefined" : "causedByIncident"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "8",
+    "comment" : {
+      "undefined" : "Relates the action with the incident."
+    },
+    "attributes" : [ "someValues", "object", "functional", "external" ],
+    "id" : "204"
+  }, {
+    "range" : "64",
+    "domain" : "8",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "205"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/detection_date",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "173",
+    "label" : {
+      "IRI-based" : "detection_date",
+      "undefined" : "detection_date"
+    },
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Date the incident was detected"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "206"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/hasRisk",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "undefined" : "hasRisk"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "30",
+    "comment" : {
+      "undefined" : "Relates the incident with the risk."
+    },
+    "attributes" : [ "object", "functional", "external" ],
+    "id" : "207"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/eudamed_srn",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "209",
+    "label" : {
+      "IRI-based" : "eudamed_srn",
+      "undefined" : "eudamed_srn"
+    },
+    "domain" : "55",
+    "comment" : {
+      "undefined" : "Unique Registration Number"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "208"
+  }, {
+    "iri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled/isIn",
+    "baseIri" : "http://www.semanticweb.org/vboxuser/ontologies/2026/3/untitled",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "isIn",
+      "undefined" : "isIn"
+    },
+    "superproperty" : [ "20" ],
+    "domain" : "55",
+    "comment" : {
+      "undefined" : "Country where the manufacturer is in."
+    },
+    "attributes" : [ "object", "external" ],
+    "id" : "210"
+  } ]
+}
